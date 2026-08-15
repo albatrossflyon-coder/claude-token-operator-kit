@@ -44,6 +44,8 @@ Full Claude Code operating system — config, guides, skills, and tools to run C
 
 All four MCP servers (fff, jcodemunch, jdatamunch, jdocmunch) registered in `~/.claude.json` at user scope — active in all Claude Code projects after restart.
 
+**2026-07-26:** binary was present on disk this whole time but had fallen out of the actual MCP registration in `~/.claude.json` (name mismatch confused earlier lookups too — the binary is `fff-mcp.exe`, not `fff`). Re-registered as `fff-mcp` at user scope, confirmed connected. Real source repo identified and cloned to `C:\Repos\fff`: `github.com/dmtrKovalenko/fff` — same project as the `fff.nvim` Neovim plugin, different binding of the same Rust core (`fff-search`). A newer nightly (0.9.7) may be available upstream — not checked/updated this pass.
+
 fff has no stable release channel — only nightlies. Latest nightly (0.9.7-nightly.e0a9e08, Jun 30 2026) includes MCP server. Installed binary reports as 0.9.6.
 
 ## Pending
