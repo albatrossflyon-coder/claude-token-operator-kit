@@ -5,9 +5,9 @@ Install all three once. They run automatically after that.
 
 ---
 
-## 1. RTK — Rust Token Killer
+## 1. RTK: Rust Token Killer
 
-Intercepts every Bash command before it hits your context window and compresses the output. Transparent — you run `git status`, RTK runs it and strips the noise.
+Intercepts every Bash command before it hits your context window and compresses the output. Transparent: you run `git status`, RTK runs it and strips the noise.
 
 **Install:**
 ```bash
@@ -31,7 +31,7 @@ rtk gain           # shows token savings analytics
 
 ---
 
-## 2. jMunch Family — Smart File Reading
+## 2. jMunch Family: Smart File Reading
 
 Replaces Bash cat/grep/find with token-optimized readers. Each tool understands its file type and returns only what Claude needs.
 
@@ -44,7 +44,7 @@ Replaces Bash cat/grep/find with token-optimized readers. Each tool understands 
 **Install:**
 ```bash
 # Via Claude Code MCP config (~/.claude/claude_desktop_config.json)
-# Add the jcodemunch-mcp server — see: https://github.com/jgravelle/jcodemunch-mcp
+# Add the jcodemunch-mcp server: see: https://github.com/jgravelle/jcodemunch-mcp
 ```
 
 **Use in CLAUDE.md:**
@@ -57,7 +57,7 @@ Replaces Bash cat/grep/find with token-optimized readers. Each tool understands 
 
 ---
 
-## 3. fff — Fast File Finder
+## 3. fff: Fast File Finder
 
 Frecency-ranked file search (frequent + recent files first). Replaces `find` and `ls -r` with a single MCP call. Git-dirty files boosted to top.
 
@@ -103,4 +103,4 @@ Run `rtk gain` to see savings.
 
 ---
 
-Built by [Albatross AI](https://github.com/albatrossflyon-coder) — tools for contractors and builders who don't want to burn money on tokens.
+Built by [Albatross AI](https://github.com/albatrossflyon-coder): tools for contractors and builders who don't want to burn money on tokens.

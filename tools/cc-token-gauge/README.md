@@ -39,11 +39,11 @@ Claude Code doesn't show you what's happening to your tokens. You're flying blin
 - Whether your prompt cache is working
 - When to run `/compact` before accuracy degrades
 
-This script reads your active session JSONL directly — no API calls, no dependencies, no setup.
+This script reads your active session JSONL directly: no API calls, no dependencies, no setup.
 
 ## Install
 
-Included when you clone [claude-token-operator-kit](https://github.com/albatrossflyon-coder/claude-token-operator-kit) — no separate install needed. Requires Python 3.10+.
+Included when you clone [claude-token-operator-kit](https://github.com/albatrossflyon-coder/claude-token-operator-kit): no separate install needed. Requires Python 3.10+.
 
 ## Usage
 
@@ -88,7 +88,7 @@ Update `PRICING` in `context_gauge.py` if Anthropic changes rates.
 Anthropic's own research shows Claude's accuracy degrades in long sessions because:
 
 1. The "I don't know" circuit gets overridden by competing signals
-2. Reasoning becomes performative — right-looking but wrong
+2. Reasoning becomes performative: right-looking but wrong
 3. Sycophancy via reverse-engineered agreement
 4. Internal momentum prevents mid-sentence self-correction
 5. Context decay as earlier instructions fade
@@ -109,10 +109,10 @@ No API calls. No authentication. No packages to install.
 
 ## Customization
 
-- `REFRESH_SECS` — change refresh rate (default: 5)
-- `PRICING` — update token prices
-- `MODEL_LIMITS` — add new models or update context windows
+- `REFRESH_SECS`: change refresh rate (default: 5)
+- `PRICING`: update token prices
+- `MODEL_LIMITS`: add new models or update context windows
 
 ## License
 
-MIT — use it, fork it, ship it.
+MIT. Use it, fork it, ship it.

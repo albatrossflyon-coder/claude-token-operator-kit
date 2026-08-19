@@ -14,7 +14,7 @@ Run the context gauge in snapshot mode and print the result inline.
 1. Find the gauge script:
    - Check `tools/cc-token-gauge/context_gauge.py` relative to current working directory
    - Check `~/cc-token-gauge/context_gauge.py`
-   - If neither found: tell user it ships inside [claude-token-operator-kit](https://github.com/albatrossflyon-coder/claude-token-operator-kit) — clone that repo and run from its root
+   - If neither found: tell user it ships inside [claude-token-operator-kit](https://github.com/albatrossflyon-coder/claude-token-operator-kit): clone that repo and run from its root
 
 2. Run it with --once flag:
 ```bash
@@ -26,7 +26,7 @@ python "tools/cc-token-gauge/context_gauge.py" --once
 4. Add one line of advice based on the output:
    - Context > 80%: "Run /compact now."
    - Messages > 30 + context > 50%: "Plan to /compact before next major task."
-   - Cache efficiency < 30%: "Low cache reuse — /compact will rebuild cache and cut costs."
+   - Cache efficiency < 30%: "Low cache reuse: /compact will rebuild cache and cut costs."
    - Otherwise: "Session healthy."
 
 ## If Python Not Found
@@ -39,5 +39,5 @@ python "/path/to/claude-token-operator-kit/tools/cc-token-gauge/context_gauge.py
 
 ## Notes
 - --once flag prints once and exits. No loop, no refresh.
-- Auto-finds the active session JSONL — no path needed.
+- Auto-finds the active session JSONL: no path needed.
 - Works in CC terminal and CC Desktop.

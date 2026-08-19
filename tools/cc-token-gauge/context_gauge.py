@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-context_gauge.py — Claude Code Token Dashboard
+context_gauge.py: Claude Code Token Dashboard
 Watches the active session JSONL and displays a live token breakdown.
 Run in a separate terminal pane: python context_gauge.py
 
@@ -159,7 +159,7 @@ def render(data: dict) -> str:
     msgs      = data["messages"]
     velocity  = data["output_total"] / max(msgs, 1)
 
-    # Cache efficiency — what % of cached tokens were reads (cheap) vs writes
+    # Cache efficiency: what % of cached tokens were reads (cheap) vs writes
     cached_all  = ccr + crd
     cache_eff   = (crd / cached_all * 100) if cached_all else 0.0
 
@@ -212,13 +212,13 @@ def render(data: dict) -> str:
 
     # Advice
     if ctx_pct >= 80:
-        advice = f"  {RED}→  /compact immediately — context degrading past 80%{RESET}"
+        advice = f"  {RED}→  /compact immediately: context degrading past 80%{RESET}"
     elif msgs >= 25 or ctx_pct >= 55:
         advice = f"  {YELLOW}→  plan to /compact before message 30 or 80% context{RESET}"
     elif cache_eff < 30:
-        advice = f"  {YELLOW}→  low cache reuse — consider /compact to rebuild cache{RESET}"
+        advice = f"  {YELLOW}→  low cache reuse: consider /compact to rebuild cache{RESET}"
     else:
-        advice = f"  {GREEN}→  session healthy — keep going{RESET}"
+        advice = f"  {GREEN}→  session healthy: keep going{RESET}"
 
     lines += [
         f"║{advice}{'':>{W - len(_strip_ansi(advice)) + 1}}║",
