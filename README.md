@@ -41,6 +41,18 @@ The **token gauge**, **session system**, and **memory system** are Claude Code n
 
 ---
 
+## Tech Stack
+
+<div align="center">
+
+| 🔌 AI & Protocols | 🧰 Config & Scripting |
+|:---:|:---:|
+| <br><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-000000?style=for-the-badge" /><br> | <br><img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br> |
+
+</div>
+
+---
+
 ## What's Included
 
 ### 1. CLAUDE.md: The Operator Config

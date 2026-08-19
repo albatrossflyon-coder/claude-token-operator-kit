@@ -3,6 +3,12 @@
 Open-source Claude Code OS. Reduces token consumption 50-75% for multi-step automations.
 **Rule: Update this file every time a file is added, changed, or a feature ships.**
 
+## Tech Stack
+
+- **Languages**: YAML, Bash, PowerShell, Python
+- **AI/ML**: Claude Code, MCP Protocol
+- **Dev Tools**: fff-mcp, jCodeMunch/jDocMunch/jDataMunch, RTK, jragmunch, cto (claude-token-optimizer)
+
 ---
 
 ## What This Is
