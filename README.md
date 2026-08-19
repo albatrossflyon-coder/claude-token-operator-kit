@@ -106,7 +106,7 @@ Install (macOS/Linux — run the install script):
 curl -fsSL https://raw.githubusercontent.com/dmtrKovalenko/fff.nvim/main/install-mcp.sh | sh
 ```
 
-### jCodeMunch — Semantic Code Navigation (v1.80.1)
+### jCodeMunch — Semantic Code Navigation (v1.108.271)
 Replaces reading entire code files. Your AI gets symbol definitions, references, and call graphs — not 500 lines of raw source.
 
 **New in v1.80+: Gateway Mode v2** — jMunch now works as a universal proxy for ANY AI application using the OpenAI or Anthropic HTTP APIs, not just MCP servers. Zero code changes required. Benchmarked: 95–98.9% token reduction on wrapped apps.

@@ -27,20 +27,20 @@ Full Claude Code operating system — config, guides, skills, and tools to run C
 
 - **Repo:** `github.com/albatrossflyon-coder/claude-token-operator-kit` (public)
 - **Local:** `C:\Repos\claude-token-operator-kit`
-- Last updated: 2026-07-01
+- Last updated: 2026-08-19
 
 ---
 
-## Tool Versions — Current (2026-07-01)
+## Tool Versions — Current (2026-08-19)
 
 | Tool | Version | Location |
 |------|---------|----------|
-| jcodemunch-mcp | 1.108.90 | pip (user), MCP scope: user |
-| jdatamunch-mcp | 1.16.0 | pip (user), MCP scope: user |
-| jdocmunch-mcp | 1.92.0 | pip (user), MCP scope: user |
+| jcodemunch-mcp | 1.108.271 | pip (user), MCP scope: user |
+| jdatamunch-mcp | 1.31.7 | pip (user), MCP scope: user |
+| jdocmunch-mcp | 1.135.0 | pip (user), MCP scope: user |
 | jmunch-mcp | 0.2.1 | pip (user) |
 | fff-mcp | 0.9.6 (nightly) | `C:\Users\albat\.local\bin\fff-mcp.exe`, MCP scope: user |
-| RTK | installed | `C:\Users\albat\.cargo\bin\rtk.exe` |
+| RTK | 0.42.4 | `C:\Users\albat\.cargo\bin\rtk.exe` |
 
 All four MCP servers (fff, jcodemunch, jdatamunch, jdocmunch) registered in `~/.claude.json` at user scope — active in all Claude Code projects after restart.
 
