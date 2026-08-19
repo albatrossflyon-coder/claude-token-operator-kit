@@ -4,8 +4,6 @@ A live token dashboard for Claude Code. Runs in a second terminal pane alongside
 
 Zero dependencies. Pure Python. Works on Windows, Mac, Linux.
 
-![CC Token Dashboard](screenshot.png)
-
 ```
 ╔══════════════════════════════════════════════════════╗
 ║  CC TOKEN DASHBOARD  claude-sonnet-4-6               ║
@@ -45,11 +43,7 @@ This script reads your active session JSONL directly — no API calls, no depend
 
 ## Install
 
-```bash
-git clone https://github.com/YOUR_USERNAME/cc-token-gauge
-```
-
-That's it. Requires Python 3.10+.
+Included when you clone [claude-token-operator-kit](https://github.com/albatrossflyon-coder/claude-token-operator-kit) — no separate install needed. Requires Python 3.10+.
 
 ## Usage
 

@@ -27,6 +27,9 @@ Skills available after install:
 - `/resume-session` — load last session and get briefed before touching anything
 - `/verify` — cross-check high-stakes outputs with a second model
 - `/caveman` — compress responses ~75% when you need to conserve tokens
+- `/gauge` — one-time token usage snapshot without opening a second terminal
+
+**Optional companion (not bundled here):** `/ponytail` — a marketplace plugin that enforces lazy-senior-engineer coding discipline (shortest correct diff, no speculative abstractions). Install via the Claude Code plugin marketplace, separate from the `cp -r skills/*` step above.
 
 ## Step 3 — Start the Token Gauge (2 min)
 
@@ -78,6 +81,18 @@ mkdir -p ~/.claude/projects/$(basename $(pwd))/memory
 Add a `MEMORY.md` index file — Claude will auto-read this at session start and write to it when it learns something worth keeping.
 
 See `guides/memory-system.md` for the full setup.
+
+## Step 6 — Optional: Keep CLAUDE.md From Bloating Over Time (5 min)
+
+As your CLAUDE.md grows — more rules, more project history — session-start token cost grows with it. `cto` (claude-token-optimizer) restructures it so only a small essential set auto-loads, with old sessions/completed tasks/topic-based learnings sitting at zero token cost until actually needed. Per-repo, not global — run it in each repo you do real work in.
+
+```bash
+npm install -g claude-token-optimizer
+cto audit   # read-only — flags a bloated or missing structure
+cto init    # safe, additive — appends only missing sections, never overwrites
+```
+
+Repo: https://github.com/nadimtuhin/claude-token-optimizer
 
 ## That's It
 

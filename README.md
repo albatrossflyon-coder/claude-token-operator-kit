@@ -32,6 +32,10 @@ This kit does that.
 | **Codex CLI** | `AGENTS.md` | Port the config |
 | **Cursor / Windsurf** | `.cursorrules` | Port accuracy rules section |
 | **Goose** | TOM extension + context file | Inject via `GOOSE_MOIM_MESSAGE_FILE` |
+| **nanobot** | `AGENTS.md` / `CLAUDE.md` | Port the config — both files supported natively |
+| **OpenClaw** | `AGENTS.md` / `CLAUDE.md` | Port the config — both files supported natively |
+| **claw-code** | `AGENTS.md` / `CLAUDE.md` | Port the config — skills supported natively |
+| **OpenCode** | `AGENTS.md` | Port accuracy rules + tool priority — no skill support |
 
 The **token gauge**, **session system**, and **memory system** are Claude Code native. The **accuracy rules**, **tool priority**, and **skill concepts** work anywhere you can inject a system prompt.
 
@@ -50,12 +54,21 @@ Drop-in configuration that gives your AI agent:
 ### 2. Skills — Reusable Prompt Programs
 Run inside Claude Code via `/skill-name`:
 
+Bundled in `skills/`, installed via the `cp -r skills/*` step below:
+
 | Skill | What it does |
 |-------|-------------|
 | `save-session` | Captures full session state to a dated file. Never lose context again. |
 | `resume-session` | Loads last session and briefs you before touching anything. |
+| `gauge` | One-time token usage snapshot — context %, cost, cache efficiency — without opening a second terminal. |
 | `verify` | CC + second model cross-check loop for high-stakes outputs. |
 | `caveman` | Ultra-compressed responses. ~75% token reduction, zero accuracy loss. |
+
+Not bundled here, but a recommended companion — install separately via the Claude Code plugin marketplace:
+
+| Plugin | What it does |
+|--------|--------------|
+| `ponytail` | Lazy-senior-engineer coding discipline — shortest correct diff, no speculative abstractions. Saves tokens indirectly: less bloated code to write, re-read, and re-explain later. |
 
 ### 3. Memory System — Persistent Cross-Session Memory
 Auto-memory that persists across all conversations:
@@ -69,6 +82,16 @@ Second terminal pane. Real-time: context %, cost, cache efficiency, degradation 
 
 ```bash
 python tools/cc-token-gauge/context_gauge.py
+```
+
+### 5. cto — CLAUDE.md Token Optimizer
+Restructures a repo's `CLAUDE.md`/docs so only a small essential set auto-loads at session start — old sessions, completed tasks, and topic-based learnings sit at zero token cost until actually needed, instead of loading every time. Per-repo, not global.
+
+```bash
+npm install -g claude-token-optimizer
+cto audit    # read-only check — flags a bloated or missing structure
+cto init     # safe, additive — appends only missing sections
+cto compress # shrink a CLAUDE.md that's grown bloated over time
 ```
 
 ---
@@ -149,7 +172,7 @@ Install:
 pip install jmunch-mcp
 ```
 
-Wire into your MCP config (replace the direct jcodemunch/jdocmunch/jdatamunch commands with the jmunch-mcp proxy pointing to a config TOML). See [guides/tool-stack.md](./guides/tool-stack.md) for full wiring instructions.
+Wire into your MCP config (replace the direct jcodemunch/jdocmunch/jdatamunch commands with the jmunch-mcp proxy pointing to a config TOML). See [guides/token-stack.md](./guides/token-stack.md) for full wiring instructions.
 
 ### RTK — Rust Token Killer
 CLI proxy that compresses shell command output before it hits your context. Intercepts `git`, `npm`, `pytest`, `tsc`, and 100+ other commands and strips noise before your AI sees it.
@@ -257,7 +280,7 @@ cp -r skills/* ~/.claude/skills/
 # 4. Start token gauge (second terminal)
 python tools/cc-token-gauge/context_gauge.py
 
-# 5. Install fff + jMunch (see guides/tool-stack.md)
+# 5. Install fff + jMunch (see guides/token-stack.md)
 ```
 
 Full setup guide: [guides/20-dollar-setup.md](./guides/20-dollar-setup.md)
@@ -287,6 +310,8 @@ The token gauge was built because NLM surfaced Anthropic's degradation research.
 - **jmunch-mcp** — [jgravelle](https://github.com/jgravelle/jmunch-mcp) — MCP response compressor proxy. Wraps any MCP server and cuts response token cost 88-99%.
 - **jragmunch** — [jgravelle](https://github.com/jgravelle/jragmunch-cli) — token-efficient RAG CLI for headless Claude, jcodemunch retrieval pre-wired.
 - **RTK** — [rtk-ai](https://github.com/rtk-ai/rtk) — Rust Token Killer. CLI proxy that compresses shell output 60-90% before it hits your context.
+- **ponytail** — lazy-senior-engineer coding discipline skill. Shortest correct diff, no speculative abstractions — indirect token savings via less bloat.
+- **cto (claude-token-optimizer)** — [nadimtuhin](https://github.com/nadimtuhin/claude-token-optimizer) — restructures a repo's `CLAUDE.md`/docs so only essential content auto-loads at session start.
 - **NotebookLM** — Google — research pipeline that surfaced Anthropic's degradation research
 - **Token monitoring** — [ai-token-dashboard](https://github.com/albatrossflyon-coder/ai-token-dashboard) — live token dashboard for CC, Hermes, Gemini, and more
 

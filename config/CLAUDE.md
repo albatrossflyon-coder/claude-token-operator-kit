@@ -42,6 +42,16 @@ All Bash commands are intercepted and compressed by RTK before hitting context.
 - Return JSON with no indentation.
 - Omit null/empty keys.
 
+## Memory System (Persistent Cross-Session Memory)
+- **At session start:** read `memory/MEMORY.md` (an index, one line per entry) — go deeper into a linked file only when it's relevant to the current task.
+- **When you learn something worth keeping** (a user preference, a correction, an ongoing decision, a pointer to an external system), write a new file under `memory/` and add a one-line pointer to `MEMORY.md`. Never write memory content directly into the index.
+- Four categories, one file each:
+  - `user/` — who the user is, their role, preferences, expertise level
+  - `project/` — ongoing work, decisions, blockers (state the fact, then *why*, so it stays useful after time passes)
+  - `feedback/` — corrections and confirmed patterns, so mistakes aren't repeated
+  - `reference/` — pointers to external systems (where bugs are tracked, where docs live)
+- See `guides/memory-system.md` for the full template and file format.
+
 ## Core Rules
 - Ask before deleting anything
 - Commit after every working feature

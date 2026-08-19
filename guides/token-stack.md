@@ -44,7 +44,7 @@ Replaces Bash cat/grep/find with token-optimized readers. Each tool understands 
 **Install:**
 ```bash
 # Via Claude Code MCP config (~/.claude/claude_desktop_config.json)
-# Add the jcodemunch-mcp server — see: https://github.com/jmunch/jcodemunch-mcp
+# Add the jcodemunch-mcp server — see: https://github.com/jgravelle/jcodemunch-mcp
 ```
 
 **Use in CLAUDE.md:**
@@ -63,7 +63,7 @@ Frecency-ranked file search (frequent + recent files first). Replaces `find` and
 
 **Install:**
 ```bash
-# Download binary from: https://github.com/albatrossflyon-coder/ai-token-dashboard
+# Download binary from: https://github.com/dmtrKovalenko/fff.nvim
 # Add fff-mcp to your MCP config
 ```
 

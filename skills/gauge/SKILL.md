@@ -12,13 +12,13 @@ Run the context gauge in snapshot mode and print the result inline.
 ## Steps
 
 1. Find the gauge script:
-   - Check `tools/context-gauge/context_gauge.py` relative to current working directory
+   - Check `tools/cc-token-gauge/context_gauge.py` relative to current working directory
    - Check `~/cc-token-gauge/context_gauge.py`
-   - If neither found: tell user to install from https://github.com/albatrossflyon/cc-token-gauge
+   - If neither found: tell user it ships inside [claude-token-operator-kit](https://github.com/albatrossflyon-coder/claude-token-operator-kit) — clone that repo and run from its root
 
 2. Run it with --once flag:
 ```bash
-python "tools/context-gauge/context_gauge.py" --once
+python "tools/cc-token-gauge/context_gauge.py" --once
 ```
 
 3. Print the full dashboard output inline in the conversation.
@@ -34,7 +34,7 @@ python "tools/context-gauge/context_gauge.py" --once
 Tell the user:
 ```
 Python not found. Run this in a terminal instead:
-python "C:/Users/<you>/Desktop/Universal Brain/tools/context-gauge/context_gauge.py" --once
+python "/path/to/claude-token-operator-kit/tools/cc-token-gauge/context_gauge.py" --once
 ```
 
 ## Notes
