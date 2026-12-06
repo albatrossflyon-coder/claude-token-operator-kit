@@ -74,13 +74,13 @@ Bundled in `skills/`, installed via the `cp -r skills/*` step below:
 | `resume-session` | Loads last session and briefs you before touching anything. |
 | `gauge` | One-time token usage snapshot: context %, cost, cache efficiency: without opening a second terminal. |
 | `verify` | CC + second model cross-check loop for high-stakes outputs. |
-| `caveman` | Ultra-compressed responses. ~75% token reduction, zero accuracy loss. |
+| `caveman` | Ultra-compressed responses ([JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)). ~75% token reduction, zero accuracy loss. |
 
 Not bundled here, but a recommended companion: install separately via the Claude Code plugin marketplace:
 
 | Plugin | What it does |
 |--------|--------------|
-| `ponytail` | Lazy-senior-engineer coding discipline: shortest correct diff, no speculative abstractions. Saves tokens indirectly: less bloated code to write, re-read, and re-explain later. |
+| [`ponytail`](https://github.com/DietrichGebert/ponytail) | Lazy-senior-engineer coding discipline: shortest correct diff, no speculative abstractions. Saves tokens indirectly: less bloated code to write, re-read, and re-explain later. |
 
 ### 3. Memory System: Persistent Cross-Session Memory
 Auto-memory that persists across all conversations:
@@ -131,17 +131,17 @@ Without this rule, your agent will default to bash. With it, token usage on file
 Install (Windows: download prebuilt binary):
 ```bash
 # Download fff-mcp-x86_64-pc-windows-msvc.exe from:
-# https://github.com/dmtrKovalenko/fff.nvim/releases/latest
+# https://github.com/dmtrKovalenko/fff/releases/latest
 # Place at: C:\Users\<you>\.local\bin\fff-mcp.exe
-# Current stable: v0.9.6
+# Current stable: v0.11.0 (checked Dec 6, 2026)
 ```
 
 Install (macOS/Linux: run the install script):
 ```bash
-curl -fsSL https://raw.githubusercontent.com/dmtrKovalenko/fff.nvim/main/install-mcp.sh | sh
+curl -fsSL https://raw.githubusercontent.com/dmtrKovalenko/fff/main/install-mcp.sh | sh
 ```
 
-### jCodeMunch: Semantic Code Navigation (v1.108.271)
+### jCodeMunch: Semantic Code Navigation (v1.108.532)
 Replaces reading entire code files. Your AI gets symbol definitions, references, and call graphs: not 500 lines of raw source.
 
 **New in v1.80+: Gateway Mode v2**: jMunch now works as a universal proxy for ANY AI application using the OpenAI or Anthropic HTTP APIs, not just MCP servers. Zero code changes required. Benchmarked: 95–98.9% token reduction on wrapped apps.
@@ -315,14 +315,15 @@ The token gauge was built because NLM surfaced Anthropic's degradation research.
 ## Credits
 
 - **Karpathy framing**: Andrej Karpathy's work on understanding LLMs as deterministic systems with known failure modes
-- **fff**: [dmtrKovalenko](https://github.com/dmtrKovalenko/fff.nvim): the fastest file search toolkit for AI agents. Core of the 50-75% token savings.
+- **fff**: [dmtrKovalenko](https://github.com/dmtrKovalenko/fff): the fastest file search toolkit for AI agents. Core of the 50-75% token savings.
 - **jCodeMunch**: [jgravelle](https://github.com/jgravelle/jcodemunch-mcp): semantic code navigation via MCP
 - **jDocMunch**: [jgravelle](https://github.com/jgravelle/jdocmunch-mcp): section-level markdown navigation via MCP
 - **jDataMunch**: [jgravelle](https://github.com/jgravelle/jdatamunch-mcp): structured data navigation via MCP
 - **jmunch-mcp**: [jgravelle](https://github.com/jgravelle/jmunch-mcp): MCP response compressor proxy. Wraps any MCP server and cuts response token cost 88-99%.
 - **jragmunch**: [jgravelle](https://github.com/jgravelle/jragmunch-cli): token-efficient RAG CLI for headless Claude, jcodemunch retrieval pre-wired.
 - **RTK**: [rtk-ai](https://github.com/rtk-ai/rtk): Rust Token Killer. CLI proxy that compresses shell output 60-90% before it hits your context.
-- **ponytail**: lazy-senior-engineer coding discipline skill. Shortest correct diff, no speculative abstractions: indirect token savings via less bloat.
+- **ponytail**: [DietrichGebert](https://github.com/DietrichGebert/ponytail): lazy-senior-engineer coding discipline skill. Shortest correct diff, no speculative abstractions: indirect token savings via less bloat.
+- **caveman**: [JuliusBrussee](https://github.com/JuliusBrussee/caveman): ultra-compressed responses. The `skills/caveman` copy bundled here is an older snapshot of its skill.
 - **cto (claude-token-optimizer)**: [nadimtuhin](https://github.com/nadimtuhin/claude-token-optimizer): restructures a repo's `CLAUDE.md`/docs so only essential content auto-loads at session start.
 - **NotebookLM**: Google: research pipeline that surfaced Anthropic's degradation research
 - **Token monitoring**: [ai-token-dashboard](https://github.com/albatrossflyon-coder/ai-token-dashboard): live token dashboard for CC, Hermes, Gemini, and more

@@ -63,7 +63,7 @@ Frecency-ranked file search (frequent + recent files first). Replaces `find` and
 
 **Install:**
 ```bash
-# Download binary from: https://github.com/dmtrKovalenko/fff.nvim
+# Download binary from: https://github.com/dmtrKovalenko/fff/releases/latest
 # Add fff-mcp to your MCP config
 ```
 
