@@ -29,7 +29,7 @@ Skills available after install:
 - `/caveman`: compress responses ~75% when you need to conserve tokens
 - `/gauge`: one-time token usage snapshot without opening a second terminal
 
-**Optional companion (not bundled here):** `/ponytail`: a marketplace plugin that enforces lazy-senior-engineer coding discipline (shortest correct diff, no speculative abstractions). Install via the Claude Code plugin marketplace, separate from the `cp -r skills/*` step above.
+**Optional companion (not bundled here):** `/ponytail`: a marketplace plugin that enforces lazy-senior-engineer coding discipline (shortest correct diff, no speculative abstractions). Install via the Claude Code plugin marketplace (repo: https://github.com/DietrichGebert/ponytail), separate from the `cp -r skills/*` step above.
 
 ## Step 3: Start the Token Gauge (2 min)
 
@@ -56,9 +56,9 @@ With them, file navigation uses 50-75% fewer tokens on any real project.
 **fff (Fast File Finder):**
 ```bash
 # Install via the fff MCP server
-curl -fsSL https://raw.githubusercontent.com/dmtrKovalenko/fff.nvim/main/install-mcp.sh | bash
+curl -fsSL https://raw.githubusercontent.com/dmtrKovalenko/fff/main/install-mcp.sh | bash
 ```
-Repo: https://github.com/dmtrKovalenko/fff.nvim
+Repo: https://github.com/dmtrKovalenko/fff
 
 **jCodeMunch + jDocMunch:**
 ```bash
