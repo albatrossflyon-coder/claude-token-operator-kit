@@ -133,7 +133,7 @@ Install (Windows: download prebuilt binary):
 # Download fff-mcp-x86_64-pc-windows-msvc.exe from:
 # https://github.com/dmtrKovalenko/fff/releases/latest
 # Place at: C:\Users\<you>\.local\bin\fff-mcp.exe
-# Current stable: v0.9.6
+# Current stable: v0.11.0 (checked Dec 6, 2026)
 ```
 
 Install (macOS/Linux: run the install script):
@@ -141,7 +141,7 @@ Install (macOS/Linux: run the install script):
 curl -fsSL https://raw.githubusercontent.com/dmtrKovalenko/fff/main/install-mcp.sh | sh
 ```
 
-### jCodeMunch: Semantic Code Navigation (v1.108.271)
+### jCodeMunch: Semantic Code Navigation (v1.108.532)
 Replaces reading entire code files. Your AI gets symbol definitions, references, and call graphs: not 500 lines of raw source.
 
 **New in v1.80+: Gateway Mode v2**: jMunch now works as a universal proxy for ANY AI application using the OpenAI or Anthropic HTTP APIs, not just MCP servers. Zero code changes required. Benchmarked: 95–98.9% token reduction on wrapped apps.
